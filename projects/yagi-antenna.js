@@ -9,21 +9,25 @@
 
   Designing a Yagi-Uda antenna involves determining the optimal lengths and spacing of the elements to 
   achieve the desired gain and directivity. With a design constraint of 4 elements, the antenna was designed 
-  to have three directors and one reflector, with the driven element being a half-wave dipole. Picked up ACARS 
-  signals from local Billy Bishop Airport channel (131.475 MHz AM) approximately 4km away from antenna base station, 
-  and decoded using BlackCat software.
+  to have three directors and one reflector, with the driven element being a half-wave dipole. 
+  
+  The complete system was evaluated through antenna characterization, 
+  ACARS packet decoding, and reception of satellite transmissions 
+  from the International Space Station (ISS).
+  
+  
 
   `,
     "figures": [
       {
-        "caption": "PDMS implementation: board layout and bring-up",
-        "paragraph": `Here is the PDMS. It uses relay-based switching to provide peripherals like cameras,
-GPS, LiDAR, and radar with reliable power. In this 6 layer board (SIG-GND-SIG-PWR-GND-PWR), 20 channels have their current monitored
- using a small low-side resistor, fed to an amplifier, then to the ADC. Currently working on an improved version, 
- replacing MCU with STM32, replacing relays with high side MOSFETs, and replacing 12-5V LDO with a buck converter.`
+        "caption": "Terrestrial ACARS reception and decoding from Billy Bishop Airport (CYTZ)",
+        "paragraph": `Picked up ACARS signals from local Billy Bishop Airport channel (131.475 MHz AM) approximately 4km away from antenna recieving station, 
+  and decoded using BlackCat software. A software-defined radio was used to receive and decode the ACARS transmissions, and the packets were decoded using the BlackCat ACARS software. `
       },
       {
-        "caption": "High Level Schematics and our Self-Driving Vehicle"
+        "caption": "International Space Station (ISS) signal reception.",
+        "paragraph": `Using a predicted overhead pass of the ISS, the antenna was directed towards the satellite to receive APRS transmissions at 145.8 MHz.
+        The received signals were recorded and analyzed to confirm successful reception of the satellite transmissions, and the antenna's ability to recieve VHF transmissions from a satellite in low Earth orbit.`
       }
     ]
   };
@@ -57,18 +61,18 @@ GPS, LiDAR, and radar with reliable power. In this 6 layer board (SIG-GND-SIG-PW
         "images": [
           {
             "src": "images/yagi-uda/blackcat_acars_decoding.png",
-            "width": 44.199
+            "width": 55
           },
           {
             "src": "images/yagi-uda/acars_waterfall.png",
-            "width": 55.801
+            "width": 55
           }
         ],
         "layout": {
-          "width": 718,
+          "width": 760,
           "align": "center",
           "gap": 8,
-          "imageHeight": 180
+          "imageHeight": 200
         },
         "paragraph": text.figures[0].paragraph
       },
@@ -77,18 +81,18 @@ GPS, LiDAR, and radar with reliable power. In this 6 layer board (SIG-GND-SIG-PW
         "images": [
           {
             "src": "images/yagi-uda/iss_aim.png",
-            "width": 65.163
+            "width": 30
           },
           {
             "src": "images/yagi-uda/iss_waterfall.png",
-            "width": 34.837
+            "width": 55
           }
         ],
         "layout": {
-          "width": 654,
+          "width": 760,
           "align": "center",
           "gap": 8,
-          "imageHeight": 300
+          "imageHeight": 200
         },
         "paragraph": text.figures[1].paragraph
       }
