@@ -43,9 +43,9 @@ if (siteConfig.contact.email.trim()) {
 }
 if (github) contactLink('GitHub', github, github.replace(/^https?:\/\//, '').replace(/\/$/, ''));
 const linkedin = webAddress(siteConfig.contact.linkedin);
-if (linkedin) contactLink('LinkedIn', linkedin, 'linkedin.com/in/ryanqi');
+if (linkedin) contactLink('LinkedIn', linkedin, 'linkedin.com/in/ishmum-ahmed');
 
-const resume = document.getElementById('resume-details');
+
 const resumeUrl = siteConfig.resume.url.trim();
 // Relative files and web links are supported; executable URL schemes are excluded.
 if (resumeUrl && (webAddress(resumeUrl) ||
