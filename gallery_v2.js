@@ -51,10 +51,18 @@ ordered.forEach((category, categoryIndex) => {
         article.className = 'project';
         article.id = project.id;
         const heading = document.createElement('h3');
-        heading.textContent = `${index + 1}. ${project.title}`;
-        const description = document.createElement('p');
-        appendLinkedText(description, project.overview);
-        article.append(heading, description);
+        heading.textContent = project.title;
+        article.append(heading);
+
+        (project.overview || '')
+            .split(/\r?\n\s*\r?\n/)
+            .filter(text => text.trim())
+            .forEach(text => {
+                const description = document.createElement('p');
+                description.className = 'project-overview';
+                appendLinkedText(description, text.trim());
+                article.append(description);
+            });
 
         project.figures.forEach(group => {
             const assets = group.images.map(entry => {

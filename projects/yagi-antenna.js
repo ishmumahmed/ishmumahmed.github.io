@@ -5,15 +5,13 @@
     "title": "Yagi-Uda Antenna System for VHF Radio Front-End",
     "overview": `Designed a half-wave dipole, and Yagi-Uda antenna for VHF radio front-end, 
   integrated with an RF front-end for recieving terrestial and satellite signals in the 144-148 MHz band. 
-  The system was tested via calibratio, signal reception from the ISS, and decoding of ACARS packets.
+  The system was tested via calibration and antenna characterization, ACARS packet decoding, and signal reception from the ISS.
 
-  Designing a Yagi-Uda antenna involves determining the optimal lengths and spacing of the elements to 
+  The process of designing a Yagi-Uda antenna involves determining the optimal lengths and spacing of the elements to 
   achieve the desired gain and directivity. With a design constraint of 4 elements, the antenna was designed 
   to have three directors and one reflector, with the driven element being a half-wave dipole. 
   
-  The complete system was evaluated through antenna characterization, 
-  ACARS packet decoding, and reception of satellite transmissions 
-  from the International Space Station (ISS).
+  
   
   
 
@@ -36,7 +34,7 @@
   projects.push({
     "id": "yagi-uda",
     "title": text.title,
-    "category": "Wireless",
+    "category": "RF & Wireless",
     "assets": [
       {
         "src": "images/yagi-uda/blackcat_acars_decoding.png",
@@ -52,7 +50,7 @@
       },
       {
         "src": "images/yagi-uda/iss_waterfall.png",
-        "caption": "Recorded watfall of ISS APRS transmissions at 145.8 MHz."
+        "caption": "Recorded waterfall of ISS APRS transmissions at 145.8 MHz."
       }
     ],
     "figures": [
@@ -61,18 +59,18 @@
         "images": [
           {
             "src": "images/yagi-uda/blackcat_acars_decoding.png",
-            "width": 55
+            "width": 200
           },
           {
             "src": "images/yagi-uda/acars_waterfall.png",
-            "width": 55
+            "width": 200
           }
         ],
         "layout": {
-          "width": 760,
+          "width": 1000,
           "align": "center",
-          "gap": 8,
-          "imageHeight": 200
+          "gap": 15,
+          "imageHeight": 400
         },
         "paragraph": text.figures[0].paragraph
       },
@@ -81,18 +79,18 @@
         "images": [
           {
             "src": "images/yagi-uda/iss_aim.png",
-            "width": 30
+            "width": 50
           },
           {
             "src": "images/yagi-uda/iss_waterfall.png",
-            "width": 55
+            "width": 100
           }
         ],
         "layout": {
-          "width": 760,
+          "width": 1000,
           "align": "center",
-          "gap": 8,
-          "imageHeight": 200
+          "gap": 15,
+          "imageHeight": 400
         },
         "paragraph": text.figures[1].paragraph
       }
